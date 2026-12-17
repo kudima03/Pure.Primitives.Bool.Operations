@@ -5,7 +5,7 @@ Boolean operations for **Pure** `IBool` primitives — composable, immutable val
 [![.NET build & test](https://github.com/kudima03/Pure.Primitives.Bool.Operations/actions/workflows/build-and-test.yml/badge.svg?branch=main)](https://github.com/kudima03/Pure.Primitives.Bool.Operations/actions/workflows/build-and-test.yml)
 [![Build and Deploy](https://github.com/kudima03/Pure.Primitives.Bool.Operations/actions/workflows/publish-nuget.yml/badge.svg?branch=main)](https://github.com/kudima03/Pure.Primitives.Bool.Operations/actions/workflows/publish-nuget.yml)
 [![NuGet](https://img.shields.io/nuget/v/Pure.Primitives.Bool.Operations)](https://www.nuget.org/packages/Pure.Primitives.Bool.Operations)
-[![License: MIT](https://img.shields.io/badge/License-MIT-yellow.svg)](LICENSE)
+[![License: MIT](https://img.shields.io/badge/License-MIT-yellow.svg)](LICENSE.txt)
 
 ## Overview
 
