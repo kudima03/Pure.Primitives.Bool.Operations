@@ -1,4 +1,5 @@
 using Pure.Primitives.Abstractions.Bool;
+using Pure.Primitives.Bool.Operations.Tests.Fakes;
 
 namespace Pure.Primitives.Bool.Operations.Tests;
 
@@ -16,6 +17,23 @@ public sealed record NotTests
     {
         IBool value = new Not(new False());
         Assert.True(value.BoolValue);
+    }
+
+    [Fact]
+    public void ThrowsExceptionOnEquals()
+    {
+        IBool value = new BoolWithEvaluationMarker(true);
+        _ = Assert.Throws<NotSupportedException>(() =>
+            new Not(value).Equals(new Not(value))
+        );
+    }
+
+    [Fact]
+    public void ThrowsExceptionOnEqualsWithAnotherType()
+    {
+        _ = Assert.Throws<NotSupportedException>(() =>
+            new Not(new True()).Equals(new object())
+        );
     }
 
     [Fact]

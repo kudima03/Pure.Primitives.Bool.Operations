@@ -16,6 +16,11 @@ public sealed record Or : IBool
             ? throw new ArgumentException()
             : _parameters.Any(parameter => parameter.BoolValue);
 
+    public bool Equals(Or? other)
+    {
+        throw new NotSupportedException();
+    }
+
     public override int GetHashCode()
     {
         throw new NotSupportedException();

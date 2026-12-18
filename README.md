@@ -30,6 +30,7 @@ All types live in the `Pure.Primitives.Bool.Operations` namespace.
 
 - **Lazy evaluation** — the operation is computed only when `.BoolValue` is accessed.
 - **Composable** — any `IBool` can be nested inside another operation.
+- **No record equality** — `Equals`, `GetHashCode` and `ToString` throw `NotSupportedException`; compare `.BoolValue` instead.
 - **AOT-compatible** — no reflection; fully compatible with Native AOT.
 
 ## Dependencies
