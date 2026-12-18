@@ -13,6 +13,11 @@ public sealed record Not : IBool
 
     public bool BoolValue => !_value.BoolValue;
 
+    public bool Equals(Not? other)
+    {
+        throw new NotSupportedException();
+    }
+
     public override int GetHashCode()
     {
         throw new NotSupportedException();

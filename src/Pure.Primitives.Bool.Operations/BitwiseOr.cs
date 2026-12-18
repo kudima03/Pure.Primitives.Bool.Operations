@@ -17,6 +17,11 @@ public sealed record BitwiseOr : IBool
 #pragma warning disable CA1827
             : _parameters.Count(x => x.BoolValue) > 0;
 
+    public bool Equals(BitwiseOr? other)
+    {
+        throw new NotSupportedException();
+    }
+
     public override int GetHashCode()
     {
         throw new NotSupportedException();

@@ -16,6 +16,11 @@ public sealed record Xor : IBool
             ? throw new ArgumentException()
             : _parameters.Count(p => p.BoolValue) % 2 == 1;
 
+    public bool Equals(Xor? other)
+    {
+        throw new NotSupportedException();
+    }
+
     public override int GetHashCode()
     {
         throw new NotSupportedException();
